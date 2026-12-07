@@ -1,0 +1,6 @@
+CREATE TABLE vehicles(
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    manufacturer TEXT NOT NULL,
+    model TEXT NOT NULL,
+    year INTEGER NOT NULL CHECK (year>0)
+);
